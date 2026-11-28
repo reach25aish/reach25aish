@@ -1,9 +1,0 @@
-clinic_id,clinic_name,city,region,latitude,longitude
-C01,Bayview Clinic,San Francisco,Bay Area,37.77,-122.42
-C02,Oakwood Clinic,Oakland,Bay Area,37.8,-122.27
-C03,Santa Clara Medical,Santa Clara,South Bay,37.35,-121.95
-C04,Los Altos Family,Los Altos,South Bay,37.38,-122.11
-C05,Capitol Health,Sacramento,Central Valley,38.58,-121.49
-C06,Delta Care,Stockton,Central Valley,37.96,-121.29
-C07,Coastline Medical,Santa Cruz,Central Coast,36.97,-122.03
-C08,Napa Valley Clinic,Napa,North Bay,38.3,-122.29
