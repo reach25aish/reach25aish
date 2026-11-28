@@ -1,0 +1,11 @@
+rnk,service_name,tier,incidents,high_sev,pct_with_problem_record,cumulative_pct
+1,Search API,Tier 1,657,156,16.0,10.1
+2,Core Network,Tier 1,602,121,22.4,19.4
+3,Data Warehouse,Tier 1,580,134,27.2,28.3
+4,Reporting Portal,Tier 1,573,128,19.2,37.1
+5,Inventory Sync,Tier 1,556,115,15.6,45.7
+6,Batch Scheduler,Tier 2,532,132,20.5,53.8
+7,VPN,Tier 2,458,104,24.0,60.9
+8,Email Platform,Tier 2,414,92,19.8,67.3
+9,Monitoring Stack,Tier 2,401,108,20.9,73.4
+10,Order Management,Tier 2,390,89,22.8,79.4

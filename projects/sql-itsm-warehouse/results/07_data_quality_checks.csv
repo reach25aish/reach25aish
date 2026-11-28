@@ -1,0 +1,7 @@
+check_name,failing_rows
+resolved_before_opened,1
+status_resolved_but_no_timestamp,1
+orphan_service_keys,0
+duplicate_incident_ids,0
+sla_target_mismatch,0
+change_links_to_missing_incident,0
