@@ -1,0 +1,6 @@
+service_name,tier,changes,failure_rate_pct
+Ad Platform,Tier 3,104,14.4
+Payments Gateway,Tier 3,91,9.9
+Storage Array,Tier 3,112,9.8
+Reporting Portal,Tier 1,265,8.3
+Customer Portal,Tier 3,87,8.0
