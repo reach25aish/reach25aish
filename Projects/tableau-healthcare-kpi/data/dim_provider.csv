@@ -1,0 +1,97 @@
+provider_id,provider_name,specialty,clinic_id,fte,years_experience
+P001,Provider 001,Primary Care,C06,0.8,14
+P002,Provider 002,Cardiology,C01,0.6,28
+P003,Provider 003,Orthopedics,C02,1.0,20
+P004,Provider 004,Dermatology,C01,1.0,8
+P005,Provider 005,Pediatrics,C01,0.6,15
+P006,Provider 006,OB/GYN,C07,0.6,9
+P007,Provider 007,Endocrinology,C02,1.0,15
+P008,Provider 008,Behavioral Health,C01,1.0,5
+P009,Provider 009,Primary Care,C04,1.0,3
+P010,Provider 010,Cardiology,C07,0.6,9
+P011,Provider 011,Orthopedics,C01,1.0,29
+P012,Provider 012,Dermatology,C03,1.0,15
+P013,Provider 013,Pediatrics,C03,1.0,5
+P014,Provider 014,OB/GYN,C05,1.0,28
+P015,Provider 015,Endocrinology,C03,0.6,20
+P016,Provider 016,Behavioral Health,C04,1.0,5
+P017,Provider 017,Primary Care,C02,1.0,3
+P018,Provider 018,Cardiology,C04,1.0,23
+P019,Provider 019,Orthopedics,C07,1.0,16
+P020,Provider 020,Dermatology,C08,1.0,11
+P021,Provider 021,Pediatrics,C04,0.8,24
+P022,Provider 022,OB/GYN,C04,0.6,20
+P023,Provider 023,Endocrinology,C05,1.0,17
+P024,Provider 024,Behavioral Health,C06,1.0,11
+P025,Provider 025,Primary Care,C02,0.6,18
+P026,Provider 026,Cardiology,C07,0.8,26
+P027,Provider 027,Orthopedics,C06,0.8,17
+P028,Provider 028,Dermatology,C07,0.6,23
+P029,Provider 029,Pediatrics,C02,1.0,20
+P030,Provider 030,OB/GYN,C06,1.0,24
+P031,Provider 031,Endocrinology,C06,1.0,17
+P032,Provider 032,Behavioral Health,C08,0.6,28
+P033,Provider 033,Primary Care,C02,1.0,17
+P034,Provider 034,Cardiology,C02,0.6,25
+P035,Provider 035,Orthopedics,C05,1.0,23
+P036,Provider 036,Dermatology,C08,1.0,24
+P037,Provider 037,Pediatrics,C07,1.0,2
+P038,Provider 038,OB/GYN,C08,1.0,7
+P039,Provider 039,Endocrinology,C02,1.0,3
+P040,Provider 040,Behavioral Health,C04,1.0,6
+P041,Provider 041,Primary Care,C04,1.0,14
+P042,Provider 042,Cardiology,C08,0.6,7
+P043,Provider 043,Orthopedics,C08,1.0,19
+P044,Provider 044,Dermatology,C05,0.8,28
+P045,Provider 045,Pediatrics,C07,1.0,10
+P046,Provider 046,OB/GYN,C07,1.0,23
+P047,Provider 047,Endocrinology,C07,0.8,6
+P048,Provider 048,Behavioral Health,C02,0.8,6
+P049,Provider 049,Primary Care,C04,0.8,2
+P050,Provider 050,Cardiology,C08,1.0,7
+P051,Provider 051,Orthopedics,C05,1.0,2
+P052,Provider 052,Dermatology,C03,1.0,19
+P053,Provider 053,Pediatrics,C06,1.0,20
+P054,Provider 054,OB/GYN,C06,0.8,24
+P055,Provider 055,Endocrinology,C01,1.0,30
+P056,Provider 056,Behavioral Health,C07,1.0,14
+P057,Provider 057,Primary Care,C07,0.6,17
+P058,Provider 058,Cardiology,C07,0.6,8
+P059,Provider 059,Orthopedics,C02,0.8,16
+P060,Provider 060,Dermatology,C03,0.6,12
+P061,Provider 061,Pediatrics,C01,0.6,2
+P062,Provider 062,OB/GYN,C03,1.0,5
+P063,Provider 063,Endocrinology,C06,1.0,2
+P064,Provider 064,Behavioral Health,C02,0.8,21
+P065,Provider 065,Primary Care,C07,0.8,22
+P066,Provider 066,Cardiology,C05,1.0,21
+P067,Provider 067,Orthopedics,C06,1.0,5
+P068,Provider 068,Dermatology,C02,1.0,16
+P069,Provider 069,Pediatrics,C08,1.0,11
+P070,Provider 070,OB/GYN,C02,0.8,5
+P071,Provider 071,Endocrinology,C06,1.0,17
+P072,Provider 072,Behavioral Health,C03,1.0,2
+P073,Provider 073,Primary Care,C04,1.0,13
+P074,Provider 074,Cardiology,C03,1.0,2
+P075,Provider 075,Orthopedics,C05,0.6,24
+P076,Provider 076,Dermatology,C05,1.0,13
+P077,Provider 077,Pediatrics,C03,1.0,26
+P078,Provider 078,OB/GYN,C04,1.0,19
+P079,Provider 079,Endocrinology,C06,0.8,21
+P080,Provider 080,Behavioral Health,C04,0.8,28
+P081,Provider 081,Primary Care,C07,0.8,8
+P082,Provider 082,Cardiology,C08,1.0,25
+P083,Provider 083,Orthopedics,C01,0.6,27
+P084,Provider 084,Dermatology,C05,1.0,10
+P085,Provider 085,Pediatrics,C04,1.0,13
+P086,Provider 086,OB/GYN,C08,1.0,13
+P087,Provider 087,Endocrinology,C02,0.8,5
+P088,Provider 088,Behavioral Health,C04,1.0,8
+P089,Provider 089,Primary Care,C06,0.8,17
+P090,Provider 090,Cardiology,C01,1.0,22
+P091,Provider 091,Orthopedics,C06,0.6,28
+P092,Provider 092,Dermatology,C02,1.0,27
+P093,Provider 093,Pediatrics,C04,1.0,30
+P094,Provider 094,OB/GYN,C03,1.0,27
+P095,Provider 095,Endocrinology,C06,0.6,27
+P096,Provider 096,Behavioral Health,C07,1.0,14
